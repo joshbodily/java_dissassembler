@@ -1,2 +1,2 @@
-# java_dissassembler
+# java_disassembler
 Java class dissassembler gem.  Similar to javap.
